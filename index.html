@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poovarasan | Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./Css/style1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+      /* Integrated styles to make your project action buttons look clean and crisp */
+      .project-links {
+        display: flex;
+        gap: 10px;
+        margin-top: 15px;
+        justify-content: center;
+      }
+      .proj-btn {
+        padding: 6px 14px;
+        font-size: 0.85rem;
+        border-radius: 6px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: 500;
+      }
+      .proj-btn-git {
+        background: #24292e;
+        color: #fff !important;
+        border: 1px solid rgba(255,255,255,0.1);
+      }
+      .proj-btn-git:hover {
+        background: #333a42;
+        transform: translateY(-2px);
+      }
+      .proj-btn-live {
+        background: linear-gradient(135deg, #0072ff, #00c6ff);
+        color: #fff !important;
+      }
+      .proj-btn-live:hover {
+        opacity: 0.9;
+        transform: translateY(-2px);
+      }
+      /* Ensuring text overlay fits buttons nicely */
+      .overlay {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 15px !important;
+        text-align: center;
+      }
+    </style>
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container nav-container">
+        <a class="navbar-brand d-flex align-items-center" href="#home">
+          <img src="./Profile-img/profile_pic.png" alt="Logo" class="nav-logo-img">
+          <span class="brand-name">Poovarasan</span>
+        </a>
+
+        <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item ms-lg-3">
+              <a class="btn resume-btn text-white" href="./Resume/Poovarasan_M_Junior_Developer_Software_Resume.pdf" download>
+                Download Resume
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section id="home" class="hero-section">
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+    <div class="container hero-container animate-on-load">
+      <div class="hero-img-wrapper">
+        <img src="./Profile-img/profile_pic.png" alt="Profile Photo" class="hero-profile">
+      </div>
+      <h1 class="hero-name">Poovarasan M</h1>
+      <p class="hero-tagline">
+        I am a <span id="typewriter-text">Junior Software Developer</span><span class="cursor">|</span>
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-main btn-glow">View Projects</a>
+        <a href="#contact" class="btn-sub">Hire Me</a>
+      </div>
+
+      <div class="hero-social">
+        <a href="https://www.linkedin.com/in/vickypoovarasan2/" target="_blank" class="social-icon-wrapper" title="LinkedIn">
+          <img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn"/>
+        </a>
+        <a href="https://github.com/Vickypoovarasan" target="_blank" class="social-icon-wrapper" title="GitHub">
+          <img src="https://img.icons8.com/color/48/github--v1.png" alt="GitHub"/>
+        </a>
+        <a href="mailto:vickypoovarasan2@gmail.com" target="_blank" class="social-icon-wrapper" title="Gmail">
+          <img src="https://img.icons8.com/color-glass/48/gmail.png" alt="Gmail"/>
+        </a>
+        <a href="https://wa.me/9629250475" target="_blank" class="social-icon-wrapper" title="WhatsApp">
+          <img src="https://img.icons8.com/color/48/whatsapp--v1.png" alt="WhatsApp"/>
+        </a>
+        <a href="https://www.instagram.com/vickypoovarasan_/?hl=en" target="_blank" class="social-icon-wrapper" title="Instagram">
+          <img src="https://img.icons8.com/3d-fluency/48/instagram-logo.png" alt="Instagram"/>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about-section scroll-reveal">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <div class="about-img-container">
+          <div class="img-border-effect">
+            <img src="./Profile-img/profile_pic.png" alt="Profile Photo" class="about-img">
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="bio">
+            Hi, I’m <span class="highlight">Poovarasan</span>, a passionate <span class="highlight">Java Full-Stack Developer</span>. 
+            Currently sharpening my enterprise application engineering skills in the industry, I love creating interactive web experiences and solving complex problems with elegant code. 💻🎨
+            I thrive in building <span class="highlight">responsive, high-performance applications</span> that provide seamless user experiences. 
+            With a keen eye for software design, I combine <span class="highlight">creativity</span> and <span class="highlight">technical expertise</span> to bring robust backend solutions and clean frontends to life.  
+            I enjoy <span class="highlight">exploring ecosystem architectures</span>, optimizing database systems, and collaborating with cross-functional development teams. 🌟
+          </p>
+          <div class="fun-fact-box">
+            <p class="fun-fact"><strong>Fun Fact:</strong> I love coding with coffee ☕ and music 🎵 in the background!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="education-section scroll-reveal">
+    <div class="container">
+      <h2 class="section-title">Work Experience</h2>
+      <div class="education-grid">
+        
+        <div class="edu-card transition-card">
+          <div class="card-glow"></div>
+          <span class="edu-badge bg-success text-white">Current</span>
+          <h3>Analyst Trainee</h3>
+          <p class="edu-year">February 2026 - Present</p>
+          <p class="edu-institution">Cognizant</p>
+          <p class="edu-meta">
+            Immersive technical development focusing on <strong>Java Full-Stack</strong> development. Contributing to robust backend microservices, core ecosystem integrations, and optimizing application delivery workflows.
+          </p>
+        </div>
+
+        <div class="edu-card transition-card">
+          <div class="card-glow"></div>
+          <span class="edu-badge">Internship</span>
+          <h3>Software Developer Intern</h3>
+          <p class="edu-year">April 2025 - July 2025</p>
+          <p class="edu-institution">Aspire System India pvt Ltd</p>
+          <p class="edu-meta">
+            Designed responsive layouts, applied optimized semantic configurations using <strong>HTML/CSS, Bootstrap, and JavaScript</strong>, and integrated backend database handling rules.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="education-section scroll-reveal">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="education-grid">
+        <div class="edu-card transition-card">
+          <div class="card-glow"></div>
+          <span class="edu-badge">Graduation</span>
+          <h3>B.Sc. Computer Science</h3>
+          <p class="edu-year">2022 - 2025</p>
+          <p class="edu-institution">K M G College of Arts and Science</p>
+          <p class="edu-meta">Thiruvalluvar University • <strong>CGPA: 7.3</strong></p>
+        </div>
+
+        <div class="edu-card transition-card">
+          <div class="card-glow"></div>
+          <span class="edu-badge">HSC</span>
+          <h3>Higher Secondary Education</h3>
+          <p class="edu-year">2021 - 2022</p>
+          <p class="edu-institution">Govt Boys Higher Secondary School</p>
+          <p class="edu-meta">State Board of Tamil Nadu • <strong>Percentage: 65%</strong></p>
+        </div>
+
+        <div class="edu-card transition-card">
+          <div class="card-glow"></div>
+          <span class="edu-badge">SSLC</span>
+          <h3>SSLC (10th Grade)</h3>
+          <p class="edu-year">2019 - 2020</p>
+          <p class="edu-institution">Govt Boys Higher Secondary School</p>
+          <p class="edu-meta">State Board of Tamil Nadu • <strong>Percentage: 73%</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects-section scroll-reveal">
+    <div class="container">
+      <h2 class="section-title">My Works</h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal-card">
+          <div class="project-img-container">
+            <img src="https://img.magnific.com/free-photo/showing-cart-trolley-shopping-online-sign-graphic_53876-133967.jpg" alt="E-Commerce Web Application">
+            <div class="overlay">
+              <h3>E-Commerce Web Application</h3>
+              <p>An enterprise-grade full-stack platform built with <strong>Angular</strong> on the frontend and <strong>SpringBoot REST APIs</strong> on the backend, managing catalog lookups and data schemas via <strong>MySQL</strong>.</p>
+              <div class="project-links">
+                <a href="https://github.com/Vickypoovarasan/final-atelier-ecommerse.git" target="_blank" class="proj-btn proj-btn-git"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="proj-btn proj-btn-live"><i class="fas fa-external-link-alt"></i> Live</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-card">
+          <div class="project-img-container">
+            <img src="https://cdni.iconscout.com/illustration/premium/thumb/expense-management-illustration-svg-download-png-7740766.png" alt="Expense Tracker">
+            <div class="overlay">
+              <h3>Expense Tracker Dashboard</h3>
+              <p>A personal finance tracker engine mapping dynamic expense transactions. Built using <strong>SpringBoot</strong> backend handling, a <strong>MySQL</strong> schema, and active <strong>HTML/CSS/JS</strong> views.</p>
+              <div class="project-links">
+                <a href="https://github.com/Vickypoovarasan/ExpenseTracker-Project.git" target="_blank" class="proj-btn proj-btn-git"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="proj-btn proj-btn-live"><i class="fas fa-external-link-alt"></i> Live</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-card">
+          <div class="project-img-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7LklGFN9M0-aH9ulMkUavrNL5HOBQtdngMnFiOMOIF14JDt5b7BVNblo&s=10" alt="Personal Portfolio">
+            <div class="overlay">
+              <h3>Personal Developer Portfolio</h3>
+              <p>This interactive, completely responsive portfolio showcasing a custom typewriter effect, scroll reveal mechanics, and structured asynchronous contact features.</p>
+              <div class="project-links">
+                <a href="https://vickypoovarasan.github.io/Poovarasan-portfolio/" target="_blank" class="proj-btn proj-btn-git"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="proj-btn proj-btn-live"><i class="fas fa-external-link-alt"></i> Live</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- <div class="project-card reveal-card">
+          <div class="project-img-container">
+            <img src="./Work-img/amazon_login_page.png" alt="Amazon Login Form">
+            <div class="overlay">
+              <h3>Amazon Login UI</h3>
+              <p>Highly precise, responsive clone built using optimized semantic HTML structure and custom CSS systems.</p>
+            </div>
+          </div>
+        </div> -->
+
+        <!-- <div class="project-card reveal-card">
+          <div class="project-img-container">
+            <img src="./Work-img/facebook_login_page.png" alt="Facebook Login Form">
+            <div class="overlay">
+              <h3>Facebook Login UI</h3>
+              <p>Clean desktop and adaptive rendering configurations matching authentic interface layouts.</p>
+            </div>
+          </div>
+        </div> -->
+
+        <!-- <div class="project-card reveal-card">
+          <div class="project-img-container">
+            <img src="./Work-img/microsoft.png" alt="Microsoft Login Form">
+            <div class="overlay">
+              <h3>Microsoft Login UI</h3>
+              <p>Clean minimal interface layout focusing on crisp typography rules and modular presentation panels.</p>
+            </div>
+          </div>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills-section scroll-reveal">
+    <div class="container">
+      <h2 class="section-title">My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Frontend Engine</h3>
+          <div class="skill">
+            <div class="skill-info"><span>HTML</span><span class="skill-num">90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="90%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-info"><span>CSS</span><span class="skill-num">85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="85%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-info"><span>JavaScript</span><span class="skill-num">70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="70%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-info"><span>Bootstrap</span><span class="skill-num">70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="70%"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Backend & Architecture</h3>
+          <div class="skill">
+            <div class="skill-info"><span>Java</span><span class="skill-num">50%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="50%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-info"><span>Python</span><span class="skill-num">50%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="50%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-info"><span>MySQL Database</span><span class="skill-num">65%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="65%"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Tools & Ecosystems</h3>
+          <div class="skill">
+            <div class="skill-info"><span>Git / GitHub</span><span class="skill-num">70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="70%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-info"><span>VS Code</span><span class="skill-num">85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="85%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-info"><span>SourceTree</span><span class="skill-num">60%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="60%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-info"><span>AI Tools Prompting</span><span class="skill-num">90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="90%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section scroll-reveal">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact-container">
+        <div class="contact-info-panel">
+          <h3>Let's Create Something Great</h3>
+          <p class="contact-desc">I am available for junior developer positions, full-stack open-source integrations, or freelance design adjustments.</p>
+          <div class="info-details">
+            <div class="info-item">
+              <span class="info-icon">📧</span>
+              <div>
+                <h4>Email Me</h4>
+                <p>vickypoovarasan2@gmail.com</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📞</span>
+              <div>
+                <h4>Call Me</h4>
+                <p>+91 9629250475</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <input type="text" name="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" name="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <input type="text" name="subject" placeholder="Subject">
+          </div>
+          <div class="form-group">
+            <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn-submit-form">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="popup" class="popup-wrapper">
+        <div class="popup-modal">
+          <span id="popup-close" class="close-modal-btn">&times;</span>
+          <div class="success-checkmark">✓</div>
+          <h3>Email Sent Successfully!</h3>
+          <p>Thank you for reaching out. I'll review your inquiry and connect with you shortly.</p>
+        </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <h2>Poovarasan</h2>
+        <p>Building clean, scalable web interactions across ecosystems. 🚀</p>
+      </div>
+      <div class="footer-links">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Works</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h3>Connect</h3>
+        <div class="social-icons">
+          <a href="https://github.com/Vickypoovarasan" target="_blank">💻</a>
+          <a href="https://www.linkedin.com/in/vickypoovarasan2/" target="_blank">💼</a>
+          <a href="https://www.instagram.com/vickypoovarasan_/?hl=en" target="_blank">📸</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">
+      <p>&copy; 2026 Poovarasan | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+  <script>
+    // Initialize EmailJS
+    (function(){
+      emailjs.init("IpM-HRGQ_mFrmZTqZ");
+    })();
+
+    // Auto-Collapse Bootstrap Navbar upon mobile link select
+    document.addEventListener('DOMContentLoaded', function () {
+      const navbarCollapseEl = document.getElementById('mainNavbar');
+      if (typeof bootstrap !== 'undefined' && navbarCollapseEl) {
+        const bsCollapse = new bootstrap.Collapse(navbarCollapseEl, { toggle: false });
+        document.querySelectorAll('#mainNavbar .nav-link, #mainNavbar .btn').forEach(link => {
+          link.addEventListener('click', () => {
+            if (navbarCollapseEl.classList.contains('show')) {
+              bsCollapse.hide();
+            }
+          });
+        });
+      }
+
+      // Smooth Viewport Scroll-Reveal Observers
+      const revealElements = document.querySelectorAll('.scroll-reveal');
+      const skillFills = document.querySelectorAll('.skill-fill');
+      
+      const observerOptions = {
+        root: null,
+        threshold: 0.15,
+        rootMargin: "0px"
+      };
+
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            
+            // Check if this component contains skill metrics, trigger progress animations
+            const skillsInCard = entry.target.querySelectorAll('.skill-fill');
+            if(skillsInCard.length > 0) {
+              skillsInCard.forEach(fill => {
+                fill.style.width = fill.getAttribute('data-fill');
+              });
+            }
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      revealElements.forEach(element => {
+        revealObserver.observe(element);
+      });
+      
+      // Explicitly trigger on-load hero transitions
+      setTimeout(() => {
+        document.querySelector('.animate-on-load')?.classList.add('loaded');
+      }, 100);
+
+      // Typewriter Dynamic Text Loop logic
+      const words = ["Junior Software Developer", "Web Interface Designer", "Problem Solver"];
+      let wordIdx = 0;
+      let charIdx = 0;
+      let isDeleting = false;
+      const targetTextEl = document.getElementById('typewriter-text');
+
+      function handleTypewriter() {
+        const currentWord = words[wordIdx];
+        if (isDeleting) {
+          targetTextEl.textContent = currentWord.substring(0, charIdx - 1);
+          charIdx--;
+        } else {
+          targetTextEl.textContent = currentWord.substring(0, charIdx + 1);
+          charIdx++;
+        }
+
+        let speed = isDeleting ? 40 : 80;
+
+        if (!isDeleting && charIdx === currentWord.length) {
+          speed = 2000; // Pause at full word completion
+          isDeleting = true;
+        } else if (isDeleting && charIdx === 0) {
+          isDeleting = false;
+          wordIdx = (wordIdx + 1) % words.length;
+          speed = 400; // Brief pause before typing next word
+        }
+
+        setTimeout(handleTypewriter, speed);
+      }
+      if(targetTextEl) handleTypewriter();
+    });
+
+    // Email Contact Form submission handling with Popups
+    document.getElementById("contact-form").addEventListener("submit", function(event) {
+      event.preventDefault();
+      const submitBtn = this.querySelector('.btn-submit-form');
+      submitBtn.textContent = 'Sending...';
+      submitBtn.disabled = true;
+
+      emailjs.sendForm("service_vickypoovarasan2", "template_vickypoovarasan", this)
+        .then(() => {
+          const popup = document.getElementById("popup");
+          popup.style.display = "flex";
+          setTimeout(() => { popup.classList.add('visible'); }, 10);
+          this.reset();
+        })
+        .catch((err) => {
+          console.error("EmailJS Error:", err);
+          alert("❌ Failed to forward transmission. Please review your setup parameters.");
+        })
+        .finally(() => {
+          submitBtn.textContent = 'Send Message';
+          submitBtn.disabled = false;
+        });
+    });
+
+    // Close Popup Interactions
+    function closePopupModal() {
+      const popup = document.getElementById("popup");
+      popup.classList.remove('visible');
+      setTimeout(() => { popup.style.display = "none"; }, 300);
+    }
+    document.getElementById("popup-close").addEventListener("click", closePopupModal);
+    document.getElementById("popup").addEventListener("click", function(e) {
+      if(e.target === this) closePopupModal();
+    });
+  </script>
+</body>
+</html>
