@@ -1,0 +1,70 @@
+/* ============================================================
+   ANIMATIONS — base/fallback states.
+   GSAP (js/main.js, js/timeline.js) drives the actual motion;
+   these rules keep things looking correct before JS runs and
+   for reduced-motion / no-JS fallback.
+   ============================================================ */
+
+.reveal-up {
+  opacity: 0;
+  transform: translateY(28px);
+}
+
+.no-js .reveal-up,
+.reduced-motion .reveal-up {
+  opacity: 1;
+  transform: none;
+}
+
+.hero-name .char,
+.hero-kicker,
+.hero-desc,
+.hero-actions,
+.hero-social,
+.hero-panel {
+  will-change: transform, opacity;
+}
+
+.typed-cursor {
+  display: inline-block;
+  width: 2px;
+  margin-left: 2px;
+  background: var(--amber);
+  animation: blink 0.9s step-end infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* Nav underline draw handled via ::after transition already in layout.css */
+
+/* Timeline item marker pulse for the current role */
+.timeline-item.is-current::before {
+  animation: pulse-ring 2.4s var(--ease-out) infinite;
+}
+
+@keyframes pulse-ring {
+  0%   { box-shadow: 0 0 0 0 var(--amber-dim); }
+  70%  { box-shadow: 0 0 0 8px transparent; }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+
+/* Project card entrance stagger target */
+.project-card {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* Skill fill bars animate width via JS; keep 0 width by default (see layout.css) */
+
+.no-js .project-card,
+.reduced-motion .project-card {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline-item.is-current::before { animation: none; }
+  .reveal-up, .project-card { opacity: 1 !important; transform: none !important; }
+}
