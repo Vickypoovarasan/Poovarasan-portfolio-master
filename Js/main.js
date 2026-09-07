@@ -2,6 +2,7 @@
 import { initCursor } from './cursor.js';
 import { initTypewriter } from './typewriter.js';
 import { initMotion } from './timeline.js';
+import { initCinematicIntro } from './intro.js';
 
 document.documentElement.classList.remove('no-js');
 
@@ -103,13 +104,14 @@ document.addEventListener('DOMContentLoaded', () => {
   initPopup();
   initCursor();
 
-  initTypewriter('role-text', [
-    'Java Full-Stack Developer',
-    'Spring Boot & REST APIs',
-    'Frontend + Database Systems',
-    'Junior Software Engineer',
-  ]);
+  initCinematicIntro(() => {
+    initTypewriter('role-text', [
+      'Java Full-Stack Developer',
+      'Spring Boot & REST APIs',
+      'Frontend + Database Systems',
+      'Junior Software Engineer',
+    ]);
 
-  // initMotion relies on the DOM above already existing (hero-name chars etc.)
-  initMotion();
+    initMotion();
+  });
 });

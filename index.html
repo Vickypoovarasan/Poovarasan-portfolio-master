@@ -10,12 +10,45 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="./Css/base.css">
-<link rel="stylesheet" href="./Css/layout.css">
-<link rel="stylesheet" href="./Css/components.css">
-<link rel="stylesheet" href="./Css/animations.css">
+<link rel="stylesheet" href="./css/base.css">
+<link rel="stylesheet" href="./css/layout.css">
+<link rel="stylesheet" href="./css/components.css">
+<link rel="stylesheet" href="./css/intro.css">
+<link rel="stylesheet" href="./css/animations.css">
 </head>
 <body>
+
+<!-- ================= CINEMATIC INTRO ================= -->
+<div id="cinematic-intro" class="intro-overlay">
+  <div class="intro-letterbox top"></div>
+  <div class="intro-letterbox bottom"></div>
+
+  <div class="intro-photo-wrap">
+    <img src="./Profile-img/profile_pic.png" alt="">
+  </div>
+  <div class="intro-vignette"></div>
+  <div class="intro-grain"></div>
+
+  <div class="intro-content">
+    <p class="intro-kicker">A portfolio by</p>
+    <h1 class="intro-title">Poovarasan M</h1>
+    <div class="intro-rule"></div>
+    <p class="intro-subtitle">Java Full-Stack Developer</p>
+  </div>
+
+  <button class="intro-skip" type="button">Skip intro</button>
+</div>
+<script>
+  (function () {
+    try {
+      var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var seen = sessionStorage.getItem('intro_seen_v1') === '1';
+      if (reduced || seen) {
+        document.getElementById('cinematic-intro').style.display = 'none';
+      }
+    } catch (e) {}
+  })();
+</script>
 
 <header class="site-header">
   <div class="container nav-row">
@@ -389,6 +422,6 @@
     if (typeof emailjs !== 'undefined') emailjs.init('IpM-HRGQ_mFrmZTqZ');
   })();
 </script>
-<script type="module" src="./Js/main.js"></script>
+<script type="module" src="./js/main.js"></script>
 </body>
 </html>

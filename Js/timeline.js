@@ -2,7 +2,7 @@
 // GSAP-driven motion: one orchestrated hero entrance + scroll-triggered
 // reveals that respond to actual scroll position.
 
-export function initMotion() {
+export function initMotion({ playHeroEntrance = true } = {}) {
   if (typeof gsap === 'undefined') return;
 
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -17,6 +17,7 @@ export function initMotion() {
   gsap.registerPlugin(ScrollTrigger);
 
   /* ---------- Hero entrance (single orchestrated sequence) ---------- */
+  if (playHeroEntrance) {
   const heroTimeline = gsap.timeline({ defaults: { ease: 'power3.out' } });
 
   heroTimeline
@@ -36,6 +37,7 @@ export function initMotion() {
       strokeDashoffset: (i, target) => target.getTotalLength ? target.getTotalLength() : 0,
       duration: 1.2,
     }, '-=0.6');
+  }
 
   /* ---------- Scroll-triggered section reveals ---------- */
   document.querySelectorAll('.reveal-up').forEach((el) => {
